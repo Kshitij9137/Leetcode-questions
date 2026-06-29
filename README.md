@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0682-baseball-game) |
@@ -43,4 +44,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
