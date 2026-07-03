@@ -1,2 +1,2 @@
 # Write your MySQL query statement below
-select product_id FROM Products where low_fats = 'Y' and recyclable = 'Y';
+select product_id FROM Products where low_fats = 'Y' and recyclable = 'Y'
