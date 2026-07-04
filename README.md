@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0412-fizz-buzz](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0412-fizz-buzz) |
 ## Database
@@ -70,4 +71,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0901-online-stock-span) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
