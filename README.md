@@ -68,10 +68,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0933-number-of-recent-calls) |
 ## Linked List
 |  |
 | ------- |
@@ -84,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0033-search-in-rotated-sorted-array) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
