@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0020-valid-parentheses) |
+| [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0232-implement-queue-using-stacks) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
 | [0344-reverse-string](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
@@ -91,11 +93,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0002-add-two-numbers) |
+| [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0509-fibonacci-number) |
 ## Binary Search
