@@ -7,9 +7,6 @@
 class Solution:
     def isSymmetric(self, root: Optional[TreeNode]) -> bool:
 
-        p = root.left
-        q = root.right
-
         def fun(p,q):
 
             if not p and not q:
@@ -21,5 +18,5 @@ class Solution:
 
             return fun(p.left, q.right) and fun(p.right, q.left)
 
-        return fun(p,q)
+        return fun(root.left,root.right)
         
