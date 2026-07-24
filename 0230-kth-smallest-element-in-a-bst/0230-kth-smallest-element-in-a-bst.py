@@ -9,7 +9,7 @@ class Solution:
         ans = []
         def Inorder(root):
             if not root:
-                return 0
+                return
             Inorder(root.left)
             nonlocal ans
             ans.append(root.val)
