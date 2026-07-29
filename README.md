@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0682-baseball-game) |
+| [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0739-daily-temperatures) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
 ## Binary Tree
 |  |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
 ## Sliding Window
 |  |
@@ -219,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
 ## Bit Manipulation
 |  |
@@ -228,4 +232,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
