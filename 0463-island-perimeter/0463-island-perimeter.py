@@ -1,24 +1,35 @@
 class Solution:
-    def islandPerimeter(self, grid: List[List[int]]) -> int:
-        row = len(grid)
-        col = len(grid[0])
-        visited = set()
+    def islandPerimeter(self, grid: List[List[int]]):
 
-        def dfs(r,c):
+        rows = len(grid)
+        cols = len(grid[0])
 
-            if r < 0 or c < 0 or r >= row or c >= col or grid[r][c] == 0:
-                return 1
+        perimeter = 0
 
+        directions = [
+            (1,0),
+            (-1,0),
+            (0,1),
+            (0,-1)
+        ]
 
-            if (r, c) in visited:
-                return 0
+        for r in range(rows):
+            for c in range(cols):
 
-            visited.add((r, c))
+                if grid[r][c] == 1:
 
-            return ( dfs(r + 1, c) + dfs(r - 1, c) + dfs(r, c + 1) + dfs(r, c - 1) )
+                    perimeter += 4
 
+                    for dr, dc in directions:
 
-        for i in range(row):
-            for j in range(col):
-                if grid[i][j] == 1:
-                    return dfs(i,j)
+                        nr = r + dr
+                        nc = c + dc
+
+                        if (
+                            0 <= nr < rows and
+                            0 <= nc < cols and
+                            grid[nr][nc] == 1
+                        ):
+                            perimeter -= 1
+
+        return perimeter
