@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0739-daily-temperatures) |
+| [0994-rotting-oranges](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0994-rotting-oranges) |
 ## Simulation
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0994-rotting-oranges) |
 ## Bit Manipulation
 |  |
 | ------- |
