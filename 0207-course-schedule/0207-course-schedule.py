@@ -1,40 +1,41 @@
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
 
-        graph = [[] for _ in range(numCourses)]
+        preMap = {i:[] for i in range(numCourses)}
 
         # Build adjacency list
-        for course, prerequisite in prerequisites:
-            graph[prerequisite].append(course)
+        for crs, pre in prerequisites:
+            preMap[crs].append(pre)
 
-        state = [0] * numCourses
+        visitSet = set()
 
-        def dfs(course):
+        def dfs(crs):
 
             # Currently visiting → cycle
-            if state[course] == 1:
+            if crs in visitSet:
                 return False
 
             # Already completely processed
-            if state[course] == 2:
+            if preMap[crs] == []:
                 return True
 
             # Mark as currently visiting
-            state[course] = 1
+            visitSet.add(crs)
 
-            for neighbor in graph[course]:
+            for pre in preMap[crs]:
 
-                if not dfs(neighbor):
+                if not dfs(pre):
                     return False
 
             # Finished processing this course
-            state[course] = 2
+            visitSet.remove(crs)
+            preMap[crs] = []
 
             return True
 
-        for course in range(numCourses):
+        for crs in range(numCourses):
 
-            if not dfs(course):
+            if not dfs(crs):
                 return False
 
         return True
