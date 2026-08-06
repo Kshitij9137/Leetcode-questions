@@ -1,26 +1,40 @@
+from collections import deque
+
 class Solution:
     def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:
 
-        prereq = { c:[] for c in range(numCourses)}
-        for crs, pre in prerequisites:
-            prereq[crs].append(pre)
-        output = []
-        visit, cycle = set(), set()
-        def dfs(crs):
-            if crs in cycle:
-                return False
-            if crs in visit:
-                return True
-            cycle.add(crs)
-            for pre in prereq[crs]:
-                if dfs(pre) == False:
-                    return False
-            cycle.remove(crs)
-            visit.add(crs)
-            output.append(crs)
-            return True
+        graph = [[] for _ in range(numCourses)]
+        indegree = [0] * numCourses
 
-        for c in range(numCourses):
-            if dfs(c) == False:
-                return []
-        return output
+        # Build graph and indegree
+        for course, prerequisite in prerequisites:
+            graph[prerequisite].append(course)
+            indegree[course] += 1
+
+        queue = deque()
+
+        # Courses with no prerequisites
+        for course in range(numCourses):
+            if indegree[course] == 0:
+                queue.append(course)
+
+        order = []
+
+        # BFS / Topological Sort
+        while queue:
+
+            course = queue.popleft()
+            order.append(course)
+
+            for neighbor in graph[course]:
+
+                indegree[neighbor] -= 1
+
+                if indegree[neighbor] == 0:
+                    queue.append(neighbor)
+
+        # Cycle exists
+        if len(order) != numCourses:
+            return []
+
+        return order
