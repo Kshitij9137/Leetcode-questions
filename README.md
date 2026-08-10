@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0032-longest-valid-parentheses) |
+| [0127-word-ladder](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0127-word-ladder) |
 | [0344-reverse-string](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0412-fizz-buzz) |
 ## Stack
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0001-two-sum) |
+| [0127-word-ladder](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0133-clone-graph) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
 ## Two Pointers
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0207-course-schedule) |
@@ -293,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
