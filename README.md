@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0841-keys-and-rooms) |
 ## Sliding Window
 |  |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0239-sliding-window-maximum) |
+| [0743-network-delay-time](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0743-network-delay-time) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0841-keys-and-rooms) |
 ## Topological Sort
 |  |
@@ -300,4 +304,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0127-word-ladder) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
