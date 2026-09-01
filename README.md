@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
 | [0542-01-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0542-01-matrix) |
+| [0560-subarray-sum-equals-k](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0721-accounts-merge) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0133-clone-graph) |
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
 | [0721-accounts-merge](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0721-accounts-merge) |
 ## Two Pointers
 |  |
@@ -364,4 +366,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0075-sort-colors) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
