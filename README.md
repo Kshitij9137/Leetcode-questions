@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0412-fizz-buzz) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0509-fibonacci-number) |
