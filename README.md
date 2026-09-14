@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
 | [0287-find-the-duplicate-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0344-reverse-string) |
+| [0876-middle-of-the-linked-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
 | ------- |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
