@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0033-search-in-rotated-sorted-array) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -389,4 +391,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
