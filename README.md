@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/Kshitij9137/Leetcode-questions/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Kshitij9137/Leetcode-questions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/Kshitij9137/Leetcode-questions/tree/master/1934-confirmation-rate) |
+| [3475-dna-pattern-recognition](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3475-dna-pattern-recognition) |
 ## Monotonic Stack
 |  |
 | ------- |
