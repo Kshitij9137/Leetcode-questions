@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0200-number-of-islands) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 ## Union-Find
@@ -397,4 +399,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0011-container-with-most-water) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
