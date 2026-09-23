@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0018-4sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0054-spiral-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0074-search-a-2d-matrix) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0088-merge-sorted-array) |
