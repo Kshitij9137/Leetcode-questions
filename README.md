@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0990-satisfiability-of-equality-equations](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0990-satisfiability-of-equality-equations) |
 | [0994-rotting-oranges](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Simulation
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0509-fibonacci-number) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Database
 |  |
 | ------- |
