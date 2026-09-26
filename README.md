@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0463-island-perimeter](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0143-reorder-list) |
+| [0283-move-zeroes](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0876-middle-of-the-linked-list) |
