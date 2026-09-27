@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0032-longest-valid-parentheses) |
 | [0127-word-ladder](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0127-word-ladder) |
+| [0242-valid-anagram](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0721-accounts-merge](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0721-accounts-merge) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0133-clone-graph) |
 | [0142-linked-list-cycle-ii](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
+| [0242-valid-anagram](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0721-accounts-merge](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0721-accounts-merge) |
 ## Design
