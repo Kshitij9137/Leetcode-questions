@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0509-fibonacci-number) |
+| [0728-self-dividing-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0728-self-dividing-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Database
 |  |
