@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0463-island-perimeter](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0496-next-greater-element-i) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0682-baseball-game) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Queue
 |  |
