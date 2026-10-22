@@ -3,5 +3,4 @@ class Solution:
 
         if n <= 1: 
             return n
-        ans = self.fib(n-1) + self.fib(n-2)
-        return ans
+        return self.fib(n-1) + self.fib(n-2)
