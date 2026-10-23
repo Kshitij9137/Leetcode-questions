@@ -2,7 +2,7 @@ class Solution:
     def fib(self, n: int) -> int:
         t0 = 0
         t1 = 1
-        a = 1
+        a = 0
         if n == 0:
             return 0
         if n == 1:
