@@ -1,10 +1,14 @@
 class Solution:
     def fib(self, n: int) -> int:
-        def DP(n,arr):
-            if n <= 1: 
-                return n
-            if arr[n] != -1:
-                return arr[n]
-            return DP(n-1, arr) + DP(n-2,arr)
-        arr = [-1 for x in range(n+1)]
-        return DP(n,arr)
+        t0 = 0
+        t1 = 1
+        a = 1
+        if n == 0:
+            return 0
+        if n == 1:
+            return 1
+        for _ in range(2,n+1):
+            a = t0 + t1
+            t0 = t1
+            t1 = a
+        return a
