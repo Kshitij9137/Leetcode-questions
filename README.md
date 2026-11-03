@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kshitij9137/Leetcode-questions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Simulation
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0728-self-dividing-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kshitij9137/Leetcode-questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Database
 |  |
 | ------- |
