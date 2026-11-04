@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0990-satisfiability-of-equality-equations](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0990-satisfiability-of-equality-equations) |
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0032-longest-valid-parentheses) |
 | [0509-fibonacci-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0542-01-matrix) |
+| [0746-min-cost-climbing-stairs](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kshitij9137/Leetcode-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1137-n-th-tribonacci-number](https://github.com/Kshitij9137/Leetcode-questions/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
