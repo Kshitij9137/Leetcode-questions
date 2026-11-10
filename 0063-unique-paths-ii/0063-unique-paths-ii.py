@@ -1,7 +1,9 @@
 class Solution:
     def uniquePathsWithObstacles(self, obstacleGrid: list[list[int]]) -> int:
+
         if obstacleGrid[0][0] == 1:
             return 0
+
         m, n = len(obstacleGrid), len(obstacleGrid[0])
         dp = [0] * n
         dp[0] = 1
@@ -12,4 +14,5 @@ class Solution:
                     dp[j] = 0
                 elif j > 0:
                     dp[j] += dp[j-1]
+                    
         return dp[n-1]
