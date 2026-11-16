@@ -1,6 +1,5 @@
 class Solution {
 public:
-
     int sumOfSquare(int num){
         int result = 0;
         int temp;
@@ -17,7 +16,7 @@ public:
         while (n != 1) {
             n = sumOfSquare(n);
             if (seen.find(n) != seen.end()) {
-                return false; // cycle detected
+                return false; 
             }
             seen.insert(n);
         }
