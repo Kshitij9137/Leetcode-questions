@@ -1,6 +1,6 @@
 class Solution:
     def subsets(self, nums: list[int]) -> list[list[int]]:
-        res = [[]]
+        ans = [[]]
         for num in nums:
-            res += [curr + [num] for curr in res]
-        return res
+            ans += [curr + [num] for curr in ans]
+        return ans
