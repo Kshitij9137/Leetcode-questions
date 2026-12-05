@@ -6,18 +6,11 @@
 #         self.right = right
 class Solution:
     def isValidBST(self, root: Optional[TreeNode]) -> bool:
-        self.ans = []
-        def inorder(node):
+      
+        def valid(node, left, right):
             if not node:
-                return
-            inorder(node.left)
-            self.ans.append(node.val)
-            inorder(node.right)
-
-        inorder(root)
-        
-        for i in range(1, len(self.ans)):
-            if self.ans[i] <= self.ans[i - 1]:
+                return True
+            if not (node.val < right and node.val > left):
                 return False
-
-        return True
+            return (valid(node.left, left, node.val) and valid(node.right, node.val, right))
+        return valid(root, float("-inf"), float("inf"))
