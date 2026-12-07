@@ -6,8 +6,27 @@
 #         self.right = right
 class Solution:
     def maxDepth(self, root: Optional[TreeNode]) -> int:
-
+        ans = temp = 0
         if not root:
             return 0
+        
+        queue = deque([root])
 
-        return 1 + max(self.maxDepth(root.left), self.maxDepth(root.right))
+        while queue:
+
+            for _ in range(len(queue)):
+
+                node = queue.popleft()
+
+                if node.left:
+                    queue.append(node.left)
+
+                if node.right:
+                    queue.append(node.right)
+
+                
+            ans += 1
+
+            
+        return ans
+        
