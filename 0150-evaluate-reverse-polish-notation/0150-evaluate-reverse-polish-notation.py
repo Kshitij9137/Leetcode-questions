@@ -3,21 +3,25 @@ class Solution:
         stack = []
         for i in tokens:
             if i == '+':
-                a = stack.pop()
-                b = stack.pop()
-                stack.append(b + a)
+                s = stack[-2] + stack[-1]
+                stack.pop()
+                stack.pop()
+                stack.append(s)
             elif i == '-':
-                a = stack.pop()
-                b = stack.pop()
-                stack.append(b-a)
+                s = stack[-2] - stack[-1]
+                stack.pop()
+                stack.pop()
+                stack.append(s)
             elif i == '*':
-                a = stack.pop()
-                b = stack.pop()
-                stack.append(b*a)
+                s = stack[-2] * stack[-1]
+                stack.pop()
+                stack.pop()
+                stack.append(s)
             elif i == '/':
-                a = stack.pop()
-                b = stack.pop()
-                stack.append(int(b/a))
+                s = int(stack[-2] / stack[-1])
+                stack.pop()
+                stack.pop()
+                stack.append(s)
             else:
                 stack.append(int(i))
         return stack[-1]
