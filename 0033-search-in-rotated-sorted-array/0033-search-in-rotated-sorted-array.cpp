@@ -3,8 +3,7 @@ public:
     int search(vector<int>& nums, int target) {
         int st = 0, end = nums.size() - 1;
         while (st <= end) {
-            int mid = 0;
-            mid = st + (end - st) / 2;
+            int mid = st + (end - st) / 2;
             if (nums[mid] == target) {
                 return mid;
             }
